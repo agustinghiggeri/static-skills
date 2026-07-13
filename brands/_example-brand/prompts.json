@@ -1,0 +1,22 @@
+{
+  "brand": "Northwind Goods",
+  "product": "[Your product] (TEMPLATE — replace)",
+  "generated_at": "2026-01-01",
+  "_note": "Fictional placeholder showing the prompts.json shape the generator expects. Phase 2 of the static-ads skill writes this file for you. generate_ads.mjs reads data.prompts[] and renders each in 1:1 and 9:16.",
+  "prompts": [
+    {
+      "template_number": 1,
+      "template_name": "question-hook-before-after",
+      "concept": "Name the core pain as a question, show a before/after split",
+      "prompt": "Clean vertical ad on a [PRIMARY COLOR] background. Top center: '[BRAND NAME]' small logo. Bold headline asking the core pain as a question: '[YOUR QUESTION HOOK]'. Center visual: a frosted-glass card split left/right — left shows the painful 'before' state, right shows the clean 'after' state connected by a glowing [ACCENT COLOR] arrow. Small captions under each side. Bottom: solid [ACCENT COLOR] rounded CTA button reading '[YOUR CTA]'. Premium, minimal, strong negative space for the headline.",
+      "notes": "Replace every [BRACKETED] field. The before/after split is the argument."
+    },
+    {
+      "template_number": 2,
+      "template_name": "bold-statement",
+      "concept": "One provocative statement as the hero, visual supports emotionally",
+      "prompt": "Deep [PRIMARY COLOR] background, premium aesthetic. Small '[BRAND NAME]' logo top center. Large dominant headline, heavy bold, two lines: '[YOUR BOLD STATEMENT]'. Below in smaller italic: '([YOUR CLARIFYING LINE])'. Center visual: a cinematic scene showing the emotional reality of the problem. Bottom: solid [ACCENT COLOR] rounded CTA button reading '[YOUR CTA]'. No stats, no icons — just weight.",
+      "notes": "The headline is the whole ad; the visual carries the emotion."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+.env.local
+*.key
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Generated output
+output/
+brands/**/output/
+brands/**/product-images/
+*.png
+*.jpg
+*.jpeg
+!brands/**/reference/*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
